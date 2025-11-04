@@ -6,7 +6,7 @@ load_dotenv()
 
 try:
     x = input("Hello, how many keywords u want to highlight (enter a number): ")
-    with open("test.txt", "r") as file:
+    with open("text.txt", "r") as file:
         text = file.read()
 except:
     print("Error occured")
