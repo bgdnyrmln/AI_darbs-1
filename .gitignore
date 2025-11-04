@@ -1,0 +1,4 @@
+# Ignore environment variable files but keep an example
+.env
+.env.*
+!.env.example
